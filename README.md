@@ -154,31 +154,6 @@ The wrapper also finds `fastload_core.dll` when it sits next to the wrapper itse
 
 If the core can't be found, the panel says so and the wrapper logs the reason to `arcdps.log` (lines start with `Fastload wrapper:`).
 
-### Settings panel
-
-The panel follows the original layout and behaviour:
-
-- Enabled
-- Cinematic Skip, Cinematic Timeout (ms) (minimum 50)
-- Dialogue Skip
-- Override Item Delete Confirmation, Include drag-and-drop delete
-- Override Item Salvage Confirmation
-- Hide Clones & Phantasms, Hide All Friendly Players, Hide Player Backpieces, Hide Player Weapons, Hide Player Armour & Outfits (only shown when enabled in the ini, as in the original), Hide Obnoxious Effects (Beta), Hide Skin Effects
-- Hide Questwidget (requires map reload). This applies the same 2-byte code patch as the original, and only if the expected bytes are found at the address Fastload located.
-- Do not show legendary gear in Armoury
-- Map ID (information)
-- Kill Gw2 Process when Unloading (Multiboxing)
-- Force Language
-
-#### Not available
-
-These parts of Fastload draw their own windows with Dear ImGui 1.80, so they can't be shown on the new arcdps:
-
-- Character Select window
-- Combat Settings indicator
-- Precise Health Percentage overlay
-
-Their ini values are kept unchanged. If you need these overlays, use [arcdps-legacy-loader](https://github.com/cheahjs/arcdps-legacy-loader) with the original Fastload instead of this wrapper.
 
 ### How it works
 
